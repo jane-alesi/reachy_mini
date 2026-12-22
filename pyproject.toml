@@ -75,7 +75,7 @@ placo_kinematics = [
 ]
 rerun = ["rerun-sdk>=0.29.0,<=0.31.3"]
 wireless-version = [
-    "semver>=3,<4",
+    "semver>=3.1.3,<4",
     "nmcli>=1.5; sys_platform == 'linux'",
     # Sealed BLE WiFi provisioning (wifi_config.py) does X25519 + HKDF +
     # AES-GCM to keep the WiFi password off the air in cleartext. Was only
